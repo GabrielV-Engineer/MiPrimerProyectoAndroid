@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- telefono en vertical -->
+    <item name="guia_titulo" format="float" type="dimen">0.15</item>
+    <item name="guia_boton" format="float" type="dimen">0.40</item>
+
+    <dimen name="texto_titulo">40sp</dimen>
+    <dimen name="texto_boton">14sp</dimen>
+    <dimen name="ancho_boton">120dp</dimen>
+    <dimen name="alto_boton">40dp</dimen>
+</resources>

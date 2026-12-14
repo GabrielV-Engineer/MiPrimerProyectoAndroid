@@ -8,13 +8,43 @@
     android:background="@drawable/fondo"
     tools:context=".MainActivity">
 
+    <!-- guias en porcentaje para que se acomode en cualquier pantalla -->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guia_titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="@dimen/guia_titulo" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guia_boton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="@dimen/guia_boton" />
+
     <TextView
+        android:id="@+id/txtBienvenido"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/bienvenido"
-        app:layout_constraintBottom_toBottomOf="parent"
+        android:textColor="@color/blanco"
+        android:textSize="@dimen/texto_titulo"
+        android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="@id/guia_titulo" />
+
+    <Button
+        android:id="@+id/btnEntrar"
+        style="@style/BotonEntrar"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/alto_boton"
+        android:minWidth="@dimen/ancho_boton"
+        android:text="@string/entrar"
+        android:textSize="@dimen/texto_boton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/guia_boton" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

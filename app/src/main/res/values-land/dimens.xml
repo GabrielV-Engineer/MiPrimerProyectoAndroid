@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- en horizontal hay menos alto, subo todo para no tapar al android -->
+    <item name="guia_titulo" format="float" type="dimen">0.10</item>
+    <item name="guia_boton" format="float" type="dimen">0.32</item>
+
+    <dimen name="texto_titulo">36sp</dimen>
+</resources>
