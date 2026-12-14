@@ -1,6 +1,10 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.MiPrimerProyectoAndroid" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Base.Theme.MiPrimerProyectoAndroid" parent="Theme.Material3.Light.NoActionBar">
+        <!-- iconos blancos arriba porque el cielo es azul -->
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- abajo estan las nubes blancas, ahi si van oscuros -->
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
     </style>
 
     <style name="Theme.MiPrimerProyectoAndroid" parent="Base.Theme.MiPrimerProyectoAndroid" />

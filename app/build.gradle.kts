@@ -23,6 +23,10 @@ android {
             )
         }
     }
+    // para poder cambiar el idioma de la app desde ajustes (android 13+)
+    androidResources {
+        generateLocaleConfig = true
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
