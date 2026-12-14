@@ -1,4 +1,6 @@
 <resources>
+    <!-- textos en español, es el idioma por defecto -->
     <string name="app_name">Mi primer proyecto Android</string>
-    <string name="hola_mundo">Hola mundo</string>
+    <string name="bienvenido">Bienvenido</string>
+    <string name="entrar">Entrar</string>
 </resources>

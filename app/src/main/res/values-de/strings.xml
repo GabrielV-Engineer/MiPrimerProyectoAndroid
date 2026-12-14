@@ -1,0 +1,6 @@
+<resources>
+    <!-- aleman -->
+    <string name="app_name">Mein erstes Android-Projekt</string>
+    <string name="bienvenido">Willkommen</string>
+    <string name="entrar">Betreten</string>
+</resources>

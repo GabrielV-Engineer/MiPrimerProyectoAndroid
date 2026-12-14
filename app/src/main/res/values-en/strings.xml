@@ -1,0 +1,6 @@
+<resources>
+    <!-- ingles -->
+    <string name="app_name">My first Android project</string>
+    <string name="bienvenido">Welcome</string>
+    <string name="entrar">Enter</string>
+</resources>
